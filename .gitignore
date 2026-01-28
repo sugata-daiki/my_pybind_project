@@ -1,0 +1,11 @@
+# Python build artifacts
+__pycache__/
+*.so
+*.pyd
+build/
+dist/
+*.egg-info/
+
+# IDE settings (optional)
+.vscode/
+.idea/
